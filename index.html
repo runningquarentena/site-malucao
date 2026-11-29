@@ -329,69 +329,83 @@
       .btn-telegram { transition: none; }
     }
 
-    /* ===== Tema BLACK NOVEMBER ===== */
+    /* ===== Tema CYBER MONDAY ===== */
     :root {
-      --bg: #09090b;
-      --card-bg: #18181b;
-      --border: #27272a;
+      --bg: #030712;
+      --card-bg: rgba(15,23,42,0.85);
+      --border: rgba(56,189,248,0.22);
       --green: #22c55e;
       --green-dark: #16a34a;
       --green-light: rgba(34,197,94,0.15);
-      --blue: #60a5fa;
-      --text: #fafafa;
-      --text-muted: #a1a1aa;
-      --gold: #facc15;
+      --blue: #38bdf8;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --cyan: #22d3ee;
+      --electric: #3b82f6;
     }
     body {
       background:
-        radial-gradient(ellipse 80% 40% at 50% 0%, rgba(250,204,21,0.10), transparent 70%),
+        radial-gradient(ellipse 90% 45% at 50% 0%, rgba(59,130,246,0.28), transparent 70%),
+        linear-gradient(rgba(56,189,248,0.07) 1px, transparent 1px) 0 0 / 28px 28px,
+        linear-gradient(90deg, rgba(56,189,248,0.07) 1px, transparent 1px) 0 0 / 28px 28px,
         var(--bg);
     }
-    .bf-ribbon {
-      background: var(--gold);
-      color: #09090b;
-      font-weight: 900;
-      font-size: 0.78rem;
-      letter-spacing: 0.08em;
+    .cm-ribbon {
+      background: linear-gradient(90deg, #1d4ed8, #0891b2);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.76rem;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       overflow: hidden;
       white-space: nowrap;
       padding: 0.45rem 0;
+      border-bottom: 1px solid rgba(34,211,238,0.5);
     }
-    .bf-ribbon-track { display: inline-flex; gap: 2rem; animation: marquee 18s linear infinite; padding-left: 2rem; }
-    @media (prefers-reduced-motion: reduce) { .bf-ribbon-track { animation: none; } }
+    .cm-ribbon-track { display: inline-flex; gap: 2rem; animation: marquee 18s linear infinite; padding-left: 2rem; }
+    @media (prefers-reduced-motion: reduce) { .cm-ribbon-track { animation: none; } }
 
-    .bf-tag {
+    .cm-tag {
       display: inline-block;
       margin: 0 auto 0.9rem;
-      padding: 0.35rem 0.85rem;
-      border: 1.5px solid var(--gold);
-      border-radius: 999px;
-      color: var(--gold);
+      padding: 0.35rem 0.9rem;
+      border: 1px solid var(--cyan);
+      border-radius: 0.4rem;
+      color: var(--cyan);
+      background: rgba(34,211,238,0.08);
+      font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
       font-size: 0.78rem;
-      font-weight: 800;
-      letter-spacing: 0.12em;
+      font-weight: 700;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
+      box-shadow: 0 0 14px rgba(34,211,238,0.25);
     }
     h1 { font-size: 1.85rem; }
-    h1 .bf { color: var(--gold); display: block; font-size: 2.3rem; letter-spacing: -0.03em; }
+    h1 .cm {
+      display: block;
+      font-size: 2.45rem;
+      letter-spacing: -0.03em;
+      background: linear-gradient(90deg, #60a5fa, #22d3ee);
+      -webkit-background-clip: text; background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 0 18px rgba(34,211,238,0.35));
+    }
 
-    .avatar { border-color: var(--gold); box-shadow: 0 0 0 6px rgba(250,204,21,0.15), 0 4px 24px rgba(250,204,21,0.25); }
-
+    .avatar { border-color: var(--cyan); box-shadow: 0 0 0 6px rgba(34,211,238,0.12), 0 0 28px rgba(59,130,246,0.45); }
 
     .btn-whatsapp { color: #052e16; box-shadow: 0 4px 22px rgba(34,197,94,0.35); }
     .btn-whatsapp:hover { color: #052e16; }
-    .btn-telegram:hover, .btn-telegram:focus-visible { color: #09090b; }
+    .btn-telegram:hover, .btn-telegram:focus-visible { color: #030712; }
 
     .store img { background: #fff; padding: 0.3rem; }
 
-    .promo-card { box-shadow: none; }
-    .promo-card img { background: #27272a; }
-    .promo-caption strong { color: var(--gold); }
+    .promo-card { box-shadow: 0 0 0 1px rgba(56,189,248,0.08), 0 8px 24px rgba(2,6,23,0.6); backdrop-filter: blur(6px); }
+    .promo-card img { background: #0f172a; }
+    .promo-caption strong { color: var(--cyan); }
 
-    .footer-headline .bf { color: var(--gold); }
+    .footer-headline .cm { color: var(--cyan); }
 
-    .sticky-bar { background: rgba(9,9,11,0.92); }
+    .sticky-bar { background: rgba(3,7,18,0.9); border-top-color: rgba(56,189,248,0.3); }
   </style>
 
   <!-- Meta Pixel Code -->
@@ -413,7 +427,7 @@
   <!-- End Meta Pixel Code -->
 </head>
 <body>
-  <div class="bf-ribbon" aria-hidden="true"><div class="bf-ribbon-track"><span>⚡ Black November</span><span>Promoção todo dia</span><span>11.11</span><span>Black Friday</span><span>Cupons direto no WhatsApp</span><span>⚡ Black November</span><span>Promoção todo dia</span><span>11.11</span><span>Black Friday</span><span>Cupons direto no WhatsApp</span><span>⚡ Black November</span><span>Promoção todo dia</span><span>11.11</span><span>Black Friday</span><span>Cupons direto no WhatsApp</span><span>⚡ Black November</span><span>Promoção todo dia</span><span>11.11</span><span>Black Friday</span><span>Cupons direto no WhatsApp</span><span>⚡ Black November</span><span>Promoção todo dia</span><span>11.11</span><span>Black Friday</span><span>Cupons direto no WhatsApp</span><span>⚡ Black November</span><span>Promoção todo dia</span><span>11.11</span><span>Black Friday</span><span>Cupons direto no WhatsApp</span></div></div>
+  <div class="cm-ribbon" aria-hidden="true"><div class="cm-ribbon-track"><span>⚡ Cyber Monday</span><span>Segunda, 30/11</span><span>Ofertas de tecnologia</span><span>Cupons direto no WhatsApp</span><span>⚡ Cyber Monday</span><span>Segunda, 30/11</span><span>Ofertas de tecnologia</span><span>Cupons direto no WhatsApp</span><span>⚡ Cyber Monday</span><span>Segunda, 30/11</span><span>Ofertas de tecnologia</span><span>Cupons direto no WhatsApp</span><span>⚡ Cyber Monday</span><span>Segunda, 30/11</span><span>Ofertas de tecnologia</span><span>Cupons direto no WhatsApp</span><span>⚡ Cyber Monday</span><span>Segunda, 30/11</span><span>Ofertas de tecnologia</span><span>Cupons direto no WhatsApp</span><span>⚡ Cyber Monday</span><span>Segunda, 30/11</span><span>Ofertas de tecnologia</span><span>Cupons direto no WhatsApp</span></div></div>
   <main>
 
     <header>
@@ -421,12 +435,12 @@
         <img src="Imagens/logo.jfif" alt="Logo maluCÃO das promoções" width="72" height="72">
       </div>
 
-      <p class="bf-tag">⚡ Black Friday o mês inteiro</p>
+      <p class="cm-tag">&gt;_ Segunda-feira · 30/11</p>
 
-      <h1><span class="bf">Black November</span>Ofertas e cupons todo dia, <span class="highlight">direto no seu WhatsApp</span></h1>
+      <h1><span class="cm">Cyber Monday</span>Ofertas e cupons, <span class="highlight">direto no seu WhatsApp</span></h1>
 
       <p class="description">
-        Do 11.11 à Black Friday, novembro tem promoção todos os dias. Nossa equipe garimpa as ofertas e avisa o grupo antes de esgotar.
+        O Cyber Monday é segunda-feira, 30/11: dia de ofertas em tecnologia, eletrônicos e muito mais. Nossa equipe garimpa e avisa o grupo antes de esgotar.
       </p>
 
 
@@ -439,7 +453,7 @@
         RECEBER DIRETAMENTE NO WHATSAPP
       </a>
       <a class="btn btn-telegram" data-cta="topo" href="https://t.me/malucaodaspromocoes" target="_blank" rel="noopener noreferrer">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.94 6.87-1.66 7.83c-.125.56-.454.7-.92.436l-2.545-1.877-1.228 1.183c-.136.136-.25.25-.512.25l.183-2.596 4.727-4.27c.205-.183-.045-.285-.318-.102l-5.840 3.68-2.516-.786c-.547-.17-.557-.547.114-.81l9.830-3.79c.455-.166.853.11.685.85z"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.94 6.87-1.66 7.83c-.125.56-.454.7-.92.436l-2.545-1.877-1.228 1.183c-.136.136-.25.25-.512.25l.183-2.596 4.727-4.27c.205-.183-.045-.285-.318-.102l-5.84 3.68-2.516-.786c-.547-.17-.557-.547.114-.81l9.83-3.79c.455-.166.853.11.685.85z"/></svg>
         Prefere Telegram?
       </a>
       <p class="trust">
@@ -493,18 +507,18 @@
 
       <div class="promo-list">
         <div class="promo-card">
-          <img src="Imagens/jbl/image.webp" onerror="this.onerror=null;this.src='Imagens/prova-jbl.webp'" alt="Comprovante de compra de JBL Boombox 4 por R$ 1.885 com cupom" width="800" height="450" fetchpriority="high">
-          <p class="promo-caption">JBL Boombox 4 — de R$ 2.449 por <strong>R$ 1.885</strong> com o cupom do grupo</p>
+          <img src="Imagens/cyber/prova-jbl-1696.webp" alt="JBL Boombox 4 recebida, com o comprovante de R$ 1.696,24" width="800" height="1000" fetchpriority="high">
+          <p class="promo-caption">JBL Boombox 4 — de R$ 2.429 por <strong>R$ 1.696</strong> com o cupom do grupo</p>
         </div>
 
         <div class="promo-card">
-          <img src="Imagens/image.webp" onerror="this.onerror=null;this.src='Imagens/signature.png'" alt="Membro mostrando o Motorola Signature recebido, com o pedido de R$ 2.399" width="800" height="1000" loading="lazy">
-          <p class="promo-caption">Motorola Signature 512 GB por <strong>R$ 2.399</strong> com o cupom do grupo</p>
+          <img src="Imagens/cyber/prova-iphone15.webp" alt="iPhone 15 de 128 GB recebido, com o comprovante de R$ 2.579" width="800" height="1000" loading="lazy">
+          <p class="promo-caption">iPhone 15 (128 GB) — de R$ 4.393 por <strong>R$ 2.579</strong> com desconto + cupom</p>
         </div>
 
         <div class="promo-card">
-          <img src="Imagens/prova-entregas.webp" onerror="this.onerror=null;this.src='Imagens/all.png'" alt="Diversos produtos recebidos por um membro do grupo" width="580" height="722" loading="lazy">
-          <p class="promo-caption">Compras de um membro que chegaram na mesma semana</p>
+          <img src="Imagens/cyber/prova-switch2.webp" alt="Nintendo Switch 2 com Mario Kart e o jogo Zelda Ocarina of Time, com os comprovantes" width="800" height="1000" loading="lazy">
+          <p class="promo-caption">Switch 2 + Mario Kart por <strong>R$ 2.899</strong> em 15x sem juros, e o Zelda por <strong>R$ 294</strong></p>
         </div>
       </div>
     </section>
@@ -513,7 +527,7 @@
 
     <div class="footer-cta">
       <p class="footer-warning">⚠️ Estas ofertas já foram encerradas.</p>
-      <p class="footer-headline">Quem já estava no grupo aproveitou.<br>Neste <span class="bf">Black November</span>, as ofertas chegam primeiro pra quem está dentro.</p>
+      <p class="footer-headline">Quem já estava no grupo aproveitou.<br>No <span class="cm">Cyber Monday</span>, as ofertas chegam primeiro pra quem está dentro.</p>
       <a class="btn btn-whatsapp" data-cta="rodape" href="https://chat.whatsapp.com/E3a2SlGF6vjCdplCpcZKAf" target="_blank" rel="noopener noreferrer">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.148-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.001 2C6.478 2 2 6.477 2 12c0 1.876.52 3.632 1.42 5.13L2 22l4.994-1.393A9.958 9.958 0 0 0 12.001 22C17.523 22 22 17.523 22 12S17.523 2 12.001 2zm0 18.174a8.16 8.16 0 0 1-4.244-1.18l-.304-.18-3.147.879.84-3.07-.198-.315A8.166 8.166 0 0 1 3.826 12c0-4.508 3.667-8.174 8.175-8.174 4.508 0 8.174 3.666 8.174 8.174 0 4.508-3.666 8.174-8.174 8.174z"/></svg>
         RECEBER DIRETAMENTE NO WHATSAPP
