@@ -272,6 +272,127 @@
       .faq { max-width: 46rem; }
       .sticky-bar { display: none; }
     }
+
+    /* ===== Tema NATAL ===== */
+    :root { --red: #b91c1c; --red-dark: #7f1d1d; --gold: #ca8a04; --bg: #fdf8f3; --border: #efe3d6; --muted: #57534e; --subtle: #78716c; }
+    body { background: #fdf8f3; }
+    .xmas-bar {
+      background: var(--red); color: #fff;
+      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.02em;
+      text-align: center; padding: 0.5rem 1rem;
+      background-image:
+        radial-gradient(circle at 10% 50%, rgba(255,255,255,.18) 1.5px, transparent 2px),
+        radial-gradient(circle at 60% 30%, rgba(255,255,255,.14) 1.5px, transparent 2px),
+        radial-gradient(circle at 85% 70%, rgba(255,255,255,.16) 1.5px, transparent 2px);
+      background-size: 90px 30px;
+    }
+    .xmas-bar b { color: #fde68a; }
+    .topbar { background: #fff; }
+    body { position: relative; }
+    .topbar { position: relative; z-index: 2; }
+    main { position: relative; z-index: 1; }
+    .hero-bg {
+      position: absolute; left: 0; right: 0; top: 0; height: 1000px; z-index: 0;
+      -webkit-mask-image: linear-gradient(#000 60%, transparent); mask-image: linear-gradient(#000 60%, transparent);
+      background:
+        radial-gradient(ellipse 70% 60% at 85% 0%, rgba(185,28,28,0.10), transparent 70%),
+        radial-gradient(ellipse 60% 50% at 0% 10%, rgba(21,128,61,0.08), transparent 70%);
+    }
+    .snow { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+    .snow::before, .snow::after {
+      content: ""; position: absolute; inset: -100px 0 0 0;
+      background-image:
+        radial-gradient(circle, rgba(148,163,184,.45) 1.6px, transparent 2px),
+        radial-gradient(circle, rgba(148,163,184,.30) 1.2px, transparent 1.6px);
+      background-size: 120px 120px, 70px 70px;
+      background-position: 0 0, 35px 50px;
+      animation: snow 18s linear infinite;
+    }
+    .snow::after { opacity: .6; background-size: 160px 160px, 95px 95px; animation-duration: 28s; }
+    @keyframes snow { from { transform: translateY(0); } to { transform: translateY(120px); } }
+    @media (prefers-reduced-motion: reduce) { .snow::before, .snow::after { animation: none; } }
+    .hero { position: relative; }
+    .live { color: var(--red); }
+    .live i, .live i::after { background: var(--red); }
+    .xmas-tag { display: inline-flex; align-items: center; gap: 0.4rem; }
+    .xmas-tag svg { width: 1rem; height: 1rem; color: var(--gold); }
+    h1 .gift { color: var(--red); }
+    .perks svg { background: #fff; color: var(--red); border: 1px solid var(--border); }
+    .stats b { color: var(--text); }
+    .save-chip { background: #fef2f2; color: var(--red); border-color: #fecaca; }
+    .footer-cta { background: linear-gradient(160deg, #7f1d1d 0%, #450a0a 100%); border-color: #7f1d1d; }
+    .footer-cta .note { color: #fde68a; }
+    .footer-cta .micro { color: #fecaca; }
+    .steps li::before { background: var(--red); }
+    .dots button.on { background: var(--red); }
+    .ended { background: rgba(127,29,29,0.9); }
+
+    .lights {
+      position: relative; z-index: 2; height: 22px; background: #fff;
+      border-bottom: 1px solid var(--border);
+      background-image:
+        radial-gradient(circle at 50% 70%, #ef4444 4px, transparent 5px),
+        radial-gradient(circle at 50% 70%, #facc15 4px, transparent 5px),
+        radial-gradient(circle at 50% 70%, #22c55e 4px, transparent 5px),
+        radial-gradient(circle at 50% 70%, #3b82f6 4px, transparent 5px),
+        radial-gradient(ellipse 60% 100% at 50% -60%, transparent 70%, #4b5563 71%, #4b5563 74%, transparent 75%);
+      background-size: 120px 22px, 120px 22px, 120px 22px, 120px 22px, 30px 22px;
+      background-position: 0 0, 30px 0, 60px 0, 90px 0, 0 0;
+    }
+    .lights::after { content: ""; position: absolute; inset: 0; background: inherit; filter: blur(5px); opacity: .55; animation: twinkle 2.4s ease-in-out infinite alternate; }
+    @keyframes twinkle { from { opacity: .25 } to { opacity: .7 } }
+    @media (prefers-reduced-motion: reduce) { .lights::after { animation: none; } }
+    .topbar { border-bottom: 0; }
+
+    /* ===== Animações de Natal ===== */
+    /* neve caindo pela página inteira (gerada pelo script no fim) */
+    .snow { display: none; }
+    .flakes { position: fixed; inset: 0; pointer-events: none; z-index: 5; overflow: hidden; }
+    .flake { position: absolute; top: -24px; animation: fall linear infinite; }
+    .flake span { display: block; color: #93c5fd; text-shadow: 0 0 3px rgba(255,255,255,.9); animation: sway ease-in-out infinite alternate; }
+    @keyframes fall { to { transform: translateY(calc(100vh + 40px)); } }
+    @keyframes sway { from { transform: translateX(-14px) rotate(0deg); } to { transform: translateX(14px) rotate(160deg); } }
+
+    /* gorro de Papai Noel no logo */
+    .logo { position: relative; display: block; }
+    .hat { position: absolute; left: -7px; top: -11px; width: 26px; height: 22px; transform: rotate(-22deg); transform-origin: 60% 90%; animation: hat 3.2s ease-in-out infinite; }
+    @keyframes hat { 0%,100% { transform: rotate(-22deg); } 50% { transform: rotate(-12deg); } }
+
+    /* bolinhas de Natal penduradas balançando */
+    .ornaments { position: relative; z-index: 3; height: 0; }
+    .ornament { position: absolute; top: 0; width: 34px; transform-origin: 50% 0; animation: swing 3.4s ease-in-out infinite alternate; }
+    .ornament.o1 { right: 14px; }
+    .ornament.o2 { right: 58px; width: 26px; animation-duration: 4.1s; animation-delay: -1.2s; }
+    .ornament.o3 { display: none; }
+    @keyframes swing { from { transform: rotate(9deg); } to { transform: rotate(-9deg); } }
+    @media (min-width: 960px) {
+      .ornament.o1 { right: 6%; width: 42px; }
+      .ornament.o2 { right: calc(6% + 58px); width: 32px; }
+      .ornament.o3 { display: block; left: 5%; width: 38px; animation-duration: 3.8s; animation-delay: -2s; }
+    }
+
+    /* brilho passando no botão, como papel de presente */
+    .btn-whatsapp { position: relative; overflow: hidden; }
+    .btn-whatsapp::after {
+      content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%;
+      background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent);
+      transform: skewX(-20deg); animation: shine 3.8s ease-in-out infinite;
+    }
+    @keyframes shine { 0%, 60% { left: -60%; } 100% { left: 130%; } }
+
+    /* estrelinhas piscando perto do título */
+    .hero-copy { position: relative; }
+    .spark { position: absolute; width: 14px; height: 14px; color: #ca8a04; animation: twk 2.2s ease-in-out infinite; }
+    .spark.s1 { top: 2.4rem; right: 8%; }
+    .spark.s2 { top: 5.6rem; right: 2%; width: 10px; height: 10px; animation-delay: -.8s; }
+    .spark.s3 { top: 0.2rem; right: 22%; width: 9px; height: 9px; animation-delay: -1.5s; }
+    @keyframes twk { 0%,100% { opacity: .15; transform: scale(.6) rotate(0); } 50% { opacity: 1; transform: scale(1) rotate(45deg); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .flakes { display: none; }
+      .hat, .ornament, .btn-whatsapp::after, .spark { animation: none; }
+      .spark { opacity: .8; }
+    }
   </style>
 
   <!-- Meta Pixel Code -->
@@ -295,15 +416,19 @@
 <body>
   <header class="topbar">
     <div class="wrap">
-      <img src="Imagens/logo.jfif" alt="" width="32" height="32">
+      <span class="logo"><img src="Imagens/logo.jfif" alt="" width="32" height="32"><svg class="hat" viewBox="0 0 40 34" aria-hidden="true"><path d="M5 27 C9 12 20 3 33 6 C29 11 27 18 29 27 Z" fill="#dc2626"/><rect x="2" y="24" width="30" height="8" rx="4" fill="#fff" stroke="#e5e7eb"/><circle cx="34" cy="7" r="5" fill="#fff" stroke="#e5e7eb"/></svg></span>
       <span>maluCÃO das promoções</span>
     </div>
   </header>
+  <div class="lights" aria-hidden="true"></div>
+  <div class="ornaments" aria-hidden="true"><svg class="ornament o1" viewBox="0 0 40 80"><line x1="20" y1="0" x2="20" y2="30" stroke="#94a3b8" stroke-width="1.5"/><rect x="15" y="27" width="10" height="7" rx="1.5" fill="#ca8a04"/><circle cx="20" cy="54" r="19" fill="#dc2626"/><path d="M3 52 Q20 60 37 52" stroke="#fde68a" stroke-width="3" fill="none"/><circle cx="13" cy="46" r="4" fill="#fff" opacity=".45"/></svg><svg class="ornament o2" viewBox="0 0 40 80"><line x1="20" y1="0" x2="20" y2="30" stroke="#94a3b8" stroke-width="1.5"/><rect x="15" y="27" width="10" height="7" rx="1.5" fill="#ca8a04"/><circle cx="20" cy="54" r="19" fill="#15803d"/><path d="M3 52 Q20 60 37 52" stroke="#fde68a" stroke-width="3" fill="none"/><circle cx="13" cy="46" r="4" fill="#fff" opacity=".45"/></svg><svg class="ornament o3" viewBox="0 0 40 80"><line x1="20" y1="0" x2="20" y2="30" stroke="#94a3b8" stroke-width="1.5"/><rect x="15" y="27" width="10" height="7" rx="1.5" fill="#ca8a04"/><circle cx="20" cy="54" r="19" fill="#ca8a04"/><path d="M3 52 Q20 60 37 52" stroke="#fff" stroke-width="3" fill="none"/><circle cx="13" cy="46" r="4" fill="#fff" opacity=".45"/></svg></div>
 
+  <div class="hero-bg" aria-hidden="true"><div class="snow"></div></div>
   <main class="wrap">
 
     <section class="hero">
       <div class="hero-copy">
+      <svg class="spark s1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg><svg class="spark s2" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg><svg class="spark s3" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
       <p class="live"><i></i>Ofertas novas todos os dias no grupo</p>
       <h1>Pare de pagar <span class="strike">preço cheio</span>.</h1>
       <p class="lead">Promoções reais e cupons das maiores lojas, direto no seu WhatsApp, antes de esgotar.</p>
@@ -496,6 +621,24 @@
       root.addEventListener('mouseenter', stop);
       root.addEventListener('mouseleave', play);
       go(0); play();
+    })();
+
+    (function () {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var box = document.createElement('div'); box.className = 'flakes'; box.setAttribute('aria-hidden', 'true');
+      var n = window.innerWidth < 600 ? 18 : 30;
+      for (var k = 0; k < n; k++) {
+        var f = document.createElement('div'); f.className = 'flake';
+        var s = document.createElement('span'); s.textContent = Math.random() < 0.55 ? '❄' : '•';
+        var size = 8 + Math.random() * 12;
+        f.style.left = (Math.random() * 100) + '%';
+        f.style.animationDuration = (9 + Math.random() * 10) + 's';
+        f.style.animationDelay = (-Math.random() * 18) + 's';
+        s.style.fontSize = size + 'px'; s.style.opacity = (0.45 + Math.random() * 0.45).toFixed(2);
+        s.style.animationDuration = (2.5 + Math.random() * 3) + 's';
+        f.appendChild(s); box.appendChild(f);
+      }
+      document.body.appendChild(box);
     })();
   </script>
 </body>
