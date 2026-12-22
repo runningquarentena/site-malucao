@@ -578,12 +578,21 @@
     (function () {
       var links = document.querySelectorAll('a[href*="chat.whatsapp.com"], a[href*="t.me/"]');
       links.forEach(function (a) {
-        a.addEventListener('click', function () {
+        a.addEventListener('click', function (e) {
           var canal = a.href.indexOf('whatsapp') !== -1 ? 'whatsapp' : 'telegram';
           var posicao = a.getAttribute('data-cta') || 'outro';
           if (typeof fbq === 'function') {
             fbq('track', 'Lead', { content_name: canal, content_category: posicao });
             fbq('trackCustom', 'EntrouNoGrupo', { canal: canal, posicao: posicao });
+            // Espera ~350 ms antes de abrir o WhatsApp/Telegram, para o evento
+            // chegar na Meta (no celular o app abre na hora e o envio se perdia).
+            // Ctrl/Cmd+clique segue o comportamento normal.
+            if (!(e.ctrlKey || e.metaKey || e.shiftKey)) {
+              e.preventDefault();
+              var href = a.href, foi = false;
+              var ir = function () { if (!foi) { foi = true; window.location.href = href; } };
+              setTimeout(ir, 350);
+            }
           }
         });
       });
