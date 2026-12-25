@@ -288,10 +288,10 @@
     .go-art { position: relative; width: 150px; height: 210px; margin: 0 auto 14px; }
     .go-art svg { width: 100%; height: 100%; overflow: visible; }
     .go .liq { transform: translateY(100%); transform-box: fill-box; }
-    .go.run .liq { animation: fill 1.5s cubic-bezier(.4,.1,.3,1) forwards; }
+    .go.run .liq { animation: fill .9s cubic-bezier(.4,.1,.3,1) forwards; }
     .go.done .liq { transform: none; }
     .go .dr { opacity: 0; }
-    .go.run .dr { animation: drip .5s ease-in 3; }
+    .go.run .dr { animation: drip .4s ease-in 2; }
     .go.run .dr.d2 { animation-delay: .17s; }
     .go .spark { opacity: 0; transform-box: fill-box; transform-origin: center; }
     .go.done .spark { animation: sp .6s ease-out forwards; }
@@ -480,11 +480,6 @@
       })();
     </script>
 
-    <section data-parte="2 Marcas" class="brands" aria-label="Marcas que a gente acompanha">
-      <p class="brands-title">Marcas que a gente acompanha</p>
-      <div class="marquee"><ul><li>COSRX</li><li>Beauty of Joseon</li><li>Anua</li><li>Medicube</li><li>Skin1004</li><li>Laneige</li><li>Round Lab</li><li>Torriden</li><li>Biodance</li><li>Innisfree</li><li>Some By Mi</li><li>Missha</li></ul><ul aria-hidden="true"><li>COSRX</li><li>Beauty of Joseon</li><li>Anua</li><li>Medicube</li><li>Skin1004</li><li>Laneige</li><li>Round Lab</li><li>Torriden</li><li>Biodance</li><li>Innisfree</li><li>Some By Mi</li><li>Missha</li></ul></div>
-    </section>
-
     <section data-parte="3 Telefone" class="section">
       <div class="wrap chat-grid">
         <div class="reveal">
@@ -613,7 +608,7 @@
     <div class="wrap">
       <p class="fb">Unnie, <em>achei!</em> · grupo de promoções de skincare coreano</p>
       <p>Faz parte do ecossistema maluCÃO das promoções</p>
-      <p>Preços e cupons podem mudar a qualquer momento. Confira as condições na loja antes de comprar. Imagens ilustrativas. As marcas citadas não têm vínculo com o grupo.</p>
+      <p>Preços e cupons podem mudar a qualquer momento. Confira as condições na loja antes de comprar. Imagens ilustrativas.</p>
       <p class="kr" lang="ko">스킨케어 · 득템 · 꿀피부</p>
     </div>
   </footer>
@@ -661,6 +656,7 @@
   <script>
     (function () {
       var foco = window.FOCO || 'geral';
+      if (typeof fbq === 'function') fbq('track', 'ViewContent', { content_category: 'kbeauty', foco: foco, versao: 'mulher' });
       // registro da visita: vai para o nosso painel (sem nome nem telefone de ninguém)
       // abrir a página com ?eu=1 faz as visitas deste aparelho não contarem; ?eu=0 volta a contar
       var visita = window.visita = [], inicio = Date.now(), jaFoi = {}, PAINEL = 'https://painel-visitas.malucaopromos.workers.dev', ficha = null, vendo = 0, desde = Date.now(), espera1 = 0, envios = 0;
@@ -749,7 +745,7 @@
         go.className = 'go'; go.hidden = false; void go.offsetWidth; go.classList.add('show');
         fundo.forEach(function (e) { e.inert = true; }); try { goT.focus({ preventScroll: true }); } catch (x) {}
         if (!reduz) go.classList.add('run');
-        var t = reduz ? 400 : 1550;
+        var t = reduz ? 400 : 900;
         timers.push(setTimeout(function () {
           go.classList.add('done');
           goT.textContent = 'Pronto! Abrindo o WhatsApp…';
@@ -765,12 +761,12 @@
         goT.textContent = 'O grupo abre em breve!';
         goS.textContent = 'Estamos preparando os primeiros achados. Volte daqui a pouco para entrar.';
         go.classList.add('breve');
-        timers.push(setTimeout(function () { go.classList.add('done', 'slow'); }, reduz ? 0 : 1550));
+        timers.push(setTimeout(function () { go.classList.add('done', 'slow'); }, reduz ? 0 : 900));
       }
       window.addEventListener('pageshow', function (e) { if (e.persisted) fechar(); });
       // foi ao WhatsApp e voltou: a página reaparece em vez de ficar presa nesta tela
       document.addEventListener('visibilitychange', function () {
-        if (go.hidden) return;
+        if (go.hidden || go.classList.contains('breve')) return;
         if (document.hidden) { saiu = true; registra('Foi para o WhatsApp'); } else if (saiu) { registra('Voltou do WhatsApp'); fechar(); }
       });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !go.hidden) fechar(); });
