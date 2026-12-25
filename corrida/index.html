@@ -430,7 +430,7 @@
       window.addEventListener('pageshow', function (e) { if (e.persisted) fechar(); });
       // foi ao WhatsApp e voltou: a página reaparece em vez de ficar presa nesta tela
       document.addEventListener('visibilitychange', function () {
-        if (go.hidden) return;
+        if (go.hidden || go.classList.contains('breve')) return;
         if (document.hidden) { saiu = true; registra('Foi para o WhatsApp'); } else if (saiu) { registra('Voltou do WhatsApp'); fechar(); }
       });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !go.hidden) fechar(); });
