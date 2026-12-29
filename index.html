@@ -6,16 +6,14 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>maluCÃO das promoções — Promoções reais e cupons das maiores lojas</title>
   <link rel="icon" type="image/png" href="Imagens/mascote-icone.png">
-  <meta name="description" content="Promoções reais e cupons de Mercado Livre, Shopee, Amazon, Nike e outras, com links oficiais das lojas. Comunidade gratuita com +20.000 membros.">
+  <meta name="description" content="Promoções reais e cupons de Mercado Livre, Shopee, Amazon, Nike e outras, com links oficiais das lojas. Canal gratuito com +25.000 inscritos.">
 
   <!-- Open Graph: preview ao compartilhar o link no WhatsApp/Telegram -->
   <meta property="og:title" content="maluCÃO das promoções — Promoções reais e cupons das maiores lojas">
-  <meta property="og:description" content="Ofertas verificadas de Mercado Livre, Shopee, Amazon e Nike, direto no seu WhatsApp. Comunidade 100% gratuita com +20.000 membros.">
-  <meta property="og:image" content="https://www.malucaopromos.com.br/Imagens/og-malucao-2026.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:description" content="Ofertas verificadas de Mercado Livre, Shopee, Amazon e Nike, direto no seu Telegram. Canal 100% gratuito com +25.000 inscritos.">
+  <meta property="og:image" content="https://www.malucaopromos.com.br/Imagens/mascote-malucao.jpg">
   <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
 
   <!-- Fonte carregada sem bloquear a renderização -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -86,8 +84,8 @@
     .btn svg { width: 1.25rem; height: 1.25rem; flex-shrink: 0; }
     .btn:active { transform: scale(0.98); }
     .btn:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
-    .btn-whatsapp { background: var(--green); color: #fff; }
-    .btn-whatsapp:hover { background: var(--green-hover); }
+    .btn-telegram { background: #0b74b5; color: #fff; }
+    .btn-telegram:hover { background: #095f95; }
 
     .alt-link {
       display: inline-flex; align-items: center; gap: 0.35rem;
@@ -151,7 +149,7 @@
     .site-footer { text-align: center; font-size: 0.8rem; color: var(--subtle); padding: 2.5rem 0 1rem; }
     .site-footer a { color: var(--subtle); }
 
-    /* ---- Barra fixa com o CTA do WhatsApp ---- */
+    /* ---- Barra fixa com o CTA do Telegram ---- */
     .sticky-bar {
       position: fixed; left: 0; right: 0; bottom: 0; z-index: 90;
       padding: 0.6rem 1rem calc(0.6rem + env(safe-area-inset-bottom));
@@ -189,7 +187,7 @@
     .savings span { font-size: 0.82rem; color: var(--muted); line-height: 1.35; }
     .savings svg { width: 2rem; height: 2rem; flex-shrink: 0; color: var(--green); }
 
-    .btn-whatsapp { box-shadow: 0 6px 20px rgba(21,128,61,0.28); font-size: 1.05rem; padding: 1.05rem 1rem; }
+    .btn-telegram { box-shadow: 0 6px 20px rgba(11,116,181,0.35); font-size: 1.05rem; padding: 1.05rem 1rem; }
     .micro { display: flex; justify-content: center; gap: 0.9rem; flex-wrap: wrap; margin-top: 0.6rem; font-size: 0.78rem; color: var(--subtle); }
     .micro span::before { content: "✓ "; color: var(--green); font-weight: 700; }
 
@@ -354,8 +352,8 @@
     .sticky-bar { background: rgba(7,11,34,0.92); border-top-color: var(--border); }
 
     /* brilho dourado passando no botão */
-    .btn-whatsapp { position: relative; overflow: hidden; }
-    .btn-whatsapp::after {
+    .btn-telegram { position: relative; overflow: hidden; }
+    .btn-telegram::after {
       content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%;
       background: linear-gradient(100deg, transparent, rgba(255,240,190,.45), transparent);
       transform: skewX(-20deg); animation: shine 3.8s ease-in-out infinite;
@@ -363,7 +361,7 @@
     @keyframes shine { 0%, 60% { left: -60%; } 100% { left: 130%; } }
 
     @media (prefers-reduced-motion: reduce) {
-      body::before, .streamer, .btn-whatsapp::after { animation: none; }
+      body::before, .streamer, .btn-telegram::after { animation: none; }
       #fireworks { display: none; }
     }
   </style>
@@ -402,7 +400,7 @@
       <div class="hero-copy">
       <p class="live"><i></i>Ofertas novas todos os dias no canal</p>
       <h1>Pare de pagar <span class="strike">preço cheio</span>.</h1>
-      <p class="lead">Promoções reais e cupons das maiores lojas, direto no seu WhatsApp, antes de esgotar.</p>
+      <p class="lead">Promoções reais e cupons das maiores lojas, direto no seu Telegram, antes de esgotar.</p>
 
       <ul class="perks">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><span><b>Alerta na hora</b> em que a oferta aparece</span></li>
@@ -410,17 +408,14 @@
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span><b>Link direto</b> para a loja oficial</span></li>
       </ul>
 
-      <a class="btn btn-whatsapp" data-cta="topo" href="https://whatsapp.com/channel/0029VbE70V4A89MkWIpvAp3a" target="_blank" rel="noopener noreferrer">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.148-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.001 2C6.478 2 2 6.477 2 12c0 1.876.52 3.632 1.42 5.13L2 22l4.994-1.393A9.958 9.958 0 0 0 12.001 22C17.523 22 22 17.523 22 12S17.523 2 12.001 2zm0 18.174a8.16 8.16 0 0 1-4.244-1.18l-.304-.18-3.147.879.84-3.07-.198-.315A8.166 8.166 0 0 1 3.826 12c0-4.508 3.667-8.174 8.175-8.174 4.508 0 8.174 3.666 8.174 8.174 0 4.508-3.666 8.174-8.174 8.174z"/></svg>
-        Quero entrar no canal grátis
+      <a class="btn btn-telegram" data-cta="topo" href="https://t.me/malucaodaspromocoes" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 3 2 11l5.500 2.200L17 7l-7.500 8v5.500l3.300-3.800 4.700 3.500z"/></svg>
+        Entrar no canal do Telegram
       </a>
-      <p class="micro"><span>Sem cadastro</span><span>100% grátis</span><span>Lojas oficiais</span></p>
+      <p class="micro"><span>Só a equipe posta</span><span>100% grátis</span><span>Lojas oficiais</span></p>
       <div class="scarcity">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.700 21a2 2 0 0 1-3.400 0"/></svg>
-        <div><strong>Ative o sininho.</strong> No canal, toque em Seguir e depois no sininho para receber o alerta na hora. Os outros seguidores não veem o seu número.</div>
-      </div>
-      <div class="cta-center">
-        <a class="alt-link" data-cta="topo" href="https://t.me/malucaodaspromocoes" target="_blank" rel="noopener noreferrer">Prefere Telegram? <strong>Entrar no canal</strong></a>
+        <div><strong>É só tocar em Entrar.</strong> Deixe as notificações do canal ligadas para receber o alerta na hora. Os outros inscritos não veem o seu número.</div>
       </div>
       </div>
 
@@ -452,7 +447,7 @@
     </section>
 
     <div class="stats">
-      <div><b>+20 mil</b><span>na comunidade</span></div>
+      <div><b>+25 mil</b><span>no canal</span></div>
       <div><b>Todo dia</b><span>ofertas novas</span></div>
       <div><b>Só admins</b><span>postam ofertas</span></div>
     </div>
@@ -471,7 +466,7 @@
 
     <section class="section offers">
       <h2>Algumas das ofertas que já passaram por aqui</h2>
-      <p class="sub">Todas já encerradas. As próximas chegam primeiro para quem segue o canal.</p>
+      <p class="sub">Todas já encerradas. As próximas chegam primeiro para quem está no canal.</p>
 
       <div class="promo-list">
         <div class="promo-card">
@@ -493,7 +488,7 @@
       <div class="section" style="padding-top:2rem">
         <h2 style="margin-bottom:0.9rem">Como funciona</h2>
         <ol class="steps">
-          <li><div><b>Siga o canal</b><span>Toque no botão, depois em Seguir, e ative o sininho. Sem cadastro.</span></div></li>
+          <li><div><b>Entre no canal</b><span>Toque no botão e, no Telegram, toque em Entrar. Pronto.</span></div></li>
           <li><div><b>Receba o alerta</b><span>Postamos a oferta e o cupom assim que aparecem.</span></div></li>
           <li><div><b>Compre na loja oficial</b><span>O link vai direto para a Amazon, Mercado Livre, Shopee e outras.</span></div></li>
         </ol>
@@ -501,12 +496,12 @@
 
       <div class="footer-cta">
         <p class="note">Essas já acabaram. A próxima pode sair hoje.</p>
-        <h2>Quem segue o canal vê primeiro. Quem não segue descobre quando já esgotou.</h2>
-        <a class="btn btn-whatsapp" data-cta="rodape" href="https://whatsapp.com/channel/0029VbE70V4A89MkWIpvAp3a" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.148-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.001 2C6.478 2 2 6.477 2 12c0 1.876.52 3.632 1.42 5.13L2 22l4.994-1.393A9.958 9.958 0 0 0 12.001 22C17.523 22 22 17.523 22 12S17.523 2 12.001 2zm0 18.174a8.16 8.16 0 0 1-4.244-1.18l-.304-.18-3.147.879.84-3.07-.198-.315A8.166 8.166 0 0 1 3.826 12c0-4.508 3.667-8.174 8.175-8.174 4.508 0 8.174 3.666 8.174 8.174 0 4.508-3.666 8.174-8.174 8.174z"/></svg>
-          Quero entrar no canal grátis
+        <h2>Quem está no canal vê primeiro. Quem não está descobre quando já esgotou.</h2>
+        <a class="btn btn-telegram" data-cta="rodape" href="https://t.me/malucaodaspromocoes" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 3 2 11l5.500 2.200L17 7l-7.500 8v5.500l3.300-3.800 4.700 3.500z"/></svg>
+          Entrar no canal do Telegram
         </a>
-        <p class="micro"><span>Sem cadastro</span><span>100% grátis</span><span>Saia quando quiser</span></p>
+        <p class="micro"><span>Só a equipe posta</span><span>100% grátis</span><span>Saia quando quiser</span></p>
       </div>
     </section>
 
@@ -517,8 +512,12 @@
         <p>Sim, 100%. Quando você compra pelo nosso link, a loja nos paga uma pequena comissão — o preço para você é o mesmo ou menor. Você nunca paga nada à comunidade.</p>
       </details>
       <details>
-        <summary>Vai lotar meu WhatsApp?</summary>
-        <p>Não. O canal fica na aba Atualizações, separado das suas conversas. Só a equipe posta, então chegam apenas ofertas e cupons. Você pode silenciar e olhar quando quiser.</p>
+        <summary>Vou receber muita mensagem?</summary>
+        <p>Só a equipe posta, sem conversa e sem corrente: chegam apenas ofertas e cupons. Você pode silenciar e olhar quando quiser.</p>
+      </details>
+      <details>
+        <summary>Preciso ter o Telegram?</summary>
+        <p>Sim. É um aplicativo grátis: se você ainda não tem, baixe na loja de aplicativos do seu celular e depois toque no botão desta página.</p>
       </details>
       <details>
         <summary>Os links são seguros?</summary>
@@ -527,40 +526,47 @@
     </section>
 
     <footer class="site-footer">
-      maluCÃO das promoções · Comunidade de ofertas e cupons<br>
-      <a href="https://t.me/malucaodaspromocoes" target="_blank" rel="noopener noreferrer">Canal no Telegram</a>
+      maluCÃO das promoções · Comunidade de ofertas e cupons
     </footer>
 
   </main>
 
   <!-- Barra fixa: aparece quando o botão principal sai da tela -->
   <div class="sticky-bar" id="sticky-bar">
-    <a class="btn btn-whatsapp" data-cta="barra-fixa" href="https://whatsapp.com/channel/0029VbE70V4A89MkWIpvAp3a" target="_blank" rel="noopener noreferrer">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.148-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.001 2C6.478 2 2 6.477 2 12c0 1.876.52 3.632 1.42 5.13L2 22l4.994-1.393A9.958 9.958 0 0 0 12.001 22C17.523 22 22 17.523 22 12S17.523 2 12.001 2zm0 18.174a8.16 8.16 0 0 1-4.244-1.18l-.304-.18-3.147.879.84-3.07-.198-.315A8.166 8.166 0 0 1 3.826 12c0-4.508 3.667-8.174 8.175-8.174 4.508 0 8.174 3.666 8.174 8.174 0 4.508-3.666 8.174-8.174 8.174z"/></svg>
-      Quero entrar no canal grátis
+    <a class="btn btn-telegram" data-cta="barra-fixa" href="https://t.me/malucaodaspromocoes" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 3 2 11l5.500 2.200L17 7l-7.500 8v5.500l3.300-3.800 4.700 3.500z"/></svg>
+      Entrar no canal do Telegram
     </a>
   </div>
 
   <script>
     /* ---- Rastreamento de conversão (Meta Pixel) ----
-       Cada clique em botão de WhatsApp/Telegram dispara:
+       Cada clique em botão do Telegram dispara:
        - "Lead" (evento padrão): use como evento de conversão/otimização no Gerenciador de Anúncios
        - "EntrouNoGrupo" (personalizado): para separar canal e posição nos relatórios */
     (function () {
-      var links = document.querySelectorAll('a[href*="whatsapp.com/"], a[href*="t.me/"]');
+      // Dentro do Instagram/Facebook/TikTok (Android) o link normal abre o navegador interno:
+      // nesse caso vamos direto ao app do Telegram, com o link normal de reserva.
+      var ua = navigator.userAgent || '';
+      var dentro = /Android/i.test(ua) && /Instagram|FBAN|FBAV|FB_IAB|FB4A|Messenger|TikTok|musical_ly|Bytedance|Line\//i.test(ua);
+      function destino(link) {
+        var canal = (link.split('t.me/')[1] || '').split(/[?#]/)[0];
+        return dentro && canal ? 'intent://resolve?domain=' + canal + '#Intent;scheme=tg;S.browser_fallback_url=' + encodeURIComponent(link) + ';end' : link;
+      }
+      var links = document.querySelectorAll('a[href*="t.me/"]');
       links.forEach(function (a) {
         a.addEventListener('click', function (e) {
-          var canal = a.href.indexOf('whatsapp') !== -1 ? 'whatsapp' : 'telegram';
+          var canal = 'telegram';
           var posicao = a.getAttribute('data-cta') || 'outro';
           if (typeof fbq === 'function') {
             fbq('track', 'Lead', { content_name: canal, content_category: posicao });
             fbq('trackCustom', 'EntrouNoGrupo', { canal: canal, posicao: posicao });
-            // Espera ~350 ms antes de abrir o WhatsApp/Telegram, para o evento
+            // Espera ~350 ms antes de abrir o Telegram, para o evento
             // chegar na Meta (no celular o app abre na hora e o envio se perdia).
             // Ctrl/Cmd+clique segue o comportamento normal.
             if (!(e.ctrlKey || e.metaKey || e.shiftKey)) {
               e.preventDefault();
-              var href = a.href, foi = false;
+              var href = destino(a.href), foi = false;
               var ir = function () { if (!foi) { foi = true; window.location.href = href; } };
               setTimeout(ir, 350);
             }
@@ -571,9 +577,9 @@
 
     (function () {
       var bar = document.getElementById('sticky-bar');
-      var buttons = document.querySelectorAll('main .btn-whatsapp');
+      var buttons = document.querySelectorAll('main .btn-telegram');
       if (!bar || !buttons.length || !('IntersectionObserver' in window)) return;
-      // A barra só aparece quando nenhum botão grande do WhatsApp está na tela
+      // A barra só aparece quando nenhum botão grande do Telegram está na tela
       var onScreen = new Set();
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) { e.isIntersecting ? onScreen.add(e.target) : onScreen.delete(e.target); });
